@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./icon.png" alt="Mio Logo" width="88" height="88" />
+  <img src="./profile/icon.png" alt="Mio Logo" width="88" height="88" />
   <h1>Mio Kōbō · 澪工房</h1>
   <p>
     <a href="https://github.com/mio-kobo/mio">Mio 编程语言</a>官方组织 · Native AOT · Mochi VM · Bunko 标准库
